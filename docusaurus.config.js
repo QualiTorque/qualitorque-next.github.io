@@ -16,6 +16,12 @@ const config = {
   projectName: 'torque-docs', // Usually your repo name.
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
+  stylesheets: [
+    {
+      href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap',
+      type: 'text/css',
+    },
+  ],
   future: {
     v4: true,
     experimental_faster: true,
@@ -38,6 +44,7 @@ const config = {
   // ],
   plugins: [
     require.resolve("docusaurus-plugin-sass"),
+    'docusaurus-plugin-image-zoom',
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -116,6 +123,14 @@ const config = {
         defaultMode: 'dark',
         respectPrefersColorScheme: false,
       },
+      zoom: {
+        // Click a screenshot to view it larger (docusaurus-plugin-image-zoom). Images in tables, such as the green dots on the roles page, are left out.
+        selector: '.markdown img:not(table img)',
+        background: {
+          light: 'rgb(255, 255, 255)',
+          dark: 'rgb(30, 30, 30)',
+        },
+      },
       navbar: {
         title: '',
         hideOnScroll: true,
@@ -126,13 +141,15 @@ const config = {
         },
         items: [
           {
+            label: 'Announcements',
             href: 'https://github.com/QualiTorque/torque-docs/discussions/categories/announcements',
-            className: 'header-announcments-link',
+            className: 'header-link',
             position: 'right',
           },
           {
+            label: 'GitHub',
             href: 'https://github.com/QualiTorque/torque-docs',
-            className: 'header-github-link',
+            className: 'header-link',
             position: 'right',
           },
         ],

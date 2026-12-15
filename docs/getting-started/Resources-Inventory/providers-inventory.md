@@ -28,7 +28,7 @@ Three metric cards sit above the provider list and update as providers are added
 - **Inventory Types** — a breakdown of providers by type (for example AWS, Azure, vCenter, and Others) with per-type counts and percentages.
 - **Capabilities Health** — progress bars summarizing the health of the Discovery and Deploy capabilities across all providers (e.g., Discovery 52%, Deploy 86%).
 
-<!-- ![Inventory metrics cards — Providers Health, Inventory Types, Capabilities Health](./images/inventory-metrics.png) -->
+![Inventory metrics cards — Providers Health, Inventory Types, Capabilities Health](/img/inventory-metrics.png)
 
 ## Provider list
 
@@ -45,7 +45,7 @@ Each row represents one provider. The columns are:
 
 Use the page controls at the bottom right to navigate large inventories.
 
-<!-- ![Provider list rows showing Type, Capabilities icons, and Labels](./images/provider-list.png) -->
+![Provider list rows showing Type, Capabilities icons, and Labels](/img/provider-list.png)
 
 :::caution
 **Delete** removes the provider from all connected spaces and cannot be undone. Deleting a Custom provider also permanently deletes its custom resources and releases any of them that are reserved.
@@ -71,8 +71,8 @@ Hover over the Discovery icon for details:
 Click **Discovery Details** in the Discovery tooltip to open the provider's details panel. The panel has three tabs:
 
 - **Details**: the provider type, **Provider Alias Name**, **Connected Space(s)** (with **Share with all spaces**), and **Labels**.
-- **Deploy** and **Discovery**: the **Capability Status** of that capability, when it was **Last Synced**, any error, and the **Provider Integration** credentials, which you can change with **Edit Credentials**. A tab of a capability the provider does not have offers **Add Deploy Capability** or **Add Discovery Capability**; a configured capability can be removed with **Remove Deploy Capability** or **Remove Discovery Capability**. See [Provider Capabilities](./provider-capabilities).
+- **Deploy** and **Discovery**: the **Capability Status** of that capability (and, on the **Discovery** tab, when it was **Last Synced**), any error, the **Provider Integration** credentials, which you can change with **Edit Credentials**, and, for providers that run through an agent, the **Selected Agent**. A tab of a capability the provider does not have offers **Add Deploy Capability** or **Add Discovery Capability**; a configured capability can be removed with **Remove Deploy Capability** or **Remove Discovery Capability**. See [Provider Capabilities](./provider-capabilities).
 
 Click **Apply changes** to save your edits, or **Discard** to close the panel without saving.
 
-<!-- SCREENSHOT: portal.qtorque.io/admin/resources_inventory with the provider details panel open on the Discovery tab (Capability Status, Last Synced, Provider Integration, Edit Credentials) -->
+![The provider details panel on the Discovery tab](/img/provider-details-panel.png)

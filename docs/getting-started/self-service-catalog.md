@@ -10,7 +10,7 @@ The **Self-Service** page is the catalog of blueprints and workflows that have b
 
 When **All Spaces** is selected in the space selector, the catalog shows the items that are published across all the spaces of the account.
 
-<!-- SCREENSHOT: portal.qtorque.io/<space> — the Self-Service Catalog with the Filters panel on the left, quick filters next to the search box, the Group by and sort controls, and a mix of blueprint and workflow cards -->
+![The Self-Service Catalog with the Filters panel, quick filters, and Group by](/img/catalog-overview.png)
 
 ## Page layout
 
@@ -19,13 +19,13 @@ When **All Spaces** is selected in the space selector, the catalog shows the ite
 | **Filters** panel | On the left. Starts with the **Quick Filters** section, which holds the **Favorites** toggle, followed by one section per label with its values and the number of matching items. Click the **Hide filters** icon in the panel header to hide the panel. |
 | **Search** | Filters the cards by name. |
 | Quick filters | Next to the search box. One button per quick-filter label, with the number of matching items. Click a quick filter to apply it. |
-| **Group by** | Groups the cards by the key of a `key:value` label, for example `Technology`. Items without that label appear under **Other Blueprints**. Clear the selection to remove the grouping. |
+| **Group by** | Groups the cards by the key of a `key:value` label, for example `Technology`. When the items carry a `Category` label, the catalog is grouped by **Category** by default. Items without the selected label appear under **Other Blueprints**. Clear the selection to remove the grouping. |
 | Sort | **Alphabetically**, **Last update time**, or **Favorites**. |
 | Cards | One card per published blueprint, blueprint family, or workflow. |
 
 ## Filtering
 
-Select one or more label values in the **Filters** panel to narrow the catalog. Each selected value appears as a chip under the search box; click the chip's **x** to remove it. Sections can be collapsed, and long sections offer **Show More** and **Show Less**.
+Select one or more label values in the **Filters** panel to narrow the catalog. You can also click a label on a card to filter by it. Each selected value appears as a chip under the search box; click the chip's **x** to remove it. Sections can be collapsed, and long sections offer **Show More** and **Show Less**.
 
 ### Quick filters
 
@@ -37,7 +37,7 @@ Hover over a card and click its star to mark the item as a favorite. Turn on the
 
 ### Validated and Experimental
 
-If items in the catalog carry a `Validated` or `Experimental` label, matching **Validated** and **Experimental** toggles appear in the **Quick Filters** section, so that you can show only validated items or only experimental ones.
+If items in the catalog carry a `Validated` or `Experimental` label, matching **Validated** and **Experimental** toggles appear in the **Quick Filters** section, so that you can show only validated items or only experimental ones. When the catalog has validated items, the **Validated** toggle is on by default, so you see only validated items until you turn it off. Torque remembers your choice for each space.
 
 ## Cards
 
@@ -53,7 +53,7 @@ Each card shows the item's icon, display name, labels, and description. Hover ov
 
 <!-- REVIEW (2026-11-06): the Clone behavior (copy stored in Torque, opened in the blueprint designer, "Choose a space" when the user has several spaces) and the "Choose a blueprint to launch" dialog with its Cheapest / Fastest / Most popular tags are taken from the frontend bundle; neither was clicked live (Clone and Launch create things). Confirm with Yaniv. -->
 
-<!-- SCREENSHOT: portal.qtorque.io/<space> — a blueprint card on hover with the star, Clone, and Launch, next to a workflow card with Execute -->
+![A blueprint card on hover with the star, Clone, and Launch](/img/catalog-cards.png)
 
 ### Details panel
 
@@ -66,7 +66,7 @@ For a blueprint family, the panel shows a **Multiple Blueprints** ribbon, and th
 
 The panel footer holds the favorite star and the **Clone** and **Launch** buttons.
 
-<!-- SCREENSHOT: portal.qtorque.io/<space>/catalog/<blueprint> — the details panel on the Details tab, scrolled to Activity and Policies -->
+![The details panel of a blueprint on the Details tab](/img/catalog-details-panel.png)
 
 ### When Launch is unavailable
 
