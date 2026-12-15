@@ -324,7 +324,7 @@ Clicking on the policy there is an option to update the rego:
 If there is no change in the data object format, the update is completed and applied across the account. However, if there is a change in the data object, we cannot complete the update until the user will complete the change of the data object, otherwise the policy will start failing and will cause a disruption for the account users. Therefore, when Torque detects a change in the format of the data object, it will load the new data object structure and wait for the user to modify it.
 Once done, the user needs to invoke the "update-rego" again and at this point it will complete successfully as the rego code and the data format match.
 
-<!--
+{/*
 ## Video: Torque policies (end-to-end tutorial)
 
 :::note
@@ -334,4 +334,4 @@ This video was recorded against the previous UI and needs to be re-recorded agai
 <video controls width="75%">
   <source src="/img/policies-full.mp4"/>
 </video>
--->
+*/}

@@ -180,7 +180,7 @@ There are 2 ways to accomplish this:
           ARM_TENANT_ID: <Tenant_ID>
           ARM_CLIENT_ID: <Client_ID>
           ```
-<!--
+{/*
 ### __Video: Connecting a new agent and using it in a blueprint__
 
 :::note
@@ -190,4 +190,4 @@ This video was recorded against the previous "Connect a Cloud" wizard and needs 
 <video controls width="75%">
   <source src="/img/connect azure agent.mp4"/>
 </video>
--->
+*/}
