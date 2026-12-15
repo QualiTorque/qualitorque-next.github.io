@@ -43,7 +43,7 @@ Torque supports 3 types of triggers, which are defined by the package being used
 -	Environment lifecycle policies (triggered on launch after completing the launch dialog, or extend). To define an environment lifecycle policy, the ".rego" file must use the package name __torque.environment__
 -	Terraform evaluation policies (triggered on terraform plan for terraform grains). To define a terraform plan evaluation policy, the ".rego" file must use the package name __torque.terraform_plan__
 
-:::tip Note
+:::tip[Note]
 Policies are applied on the space or account level, as explained in [How to set up a policy](#how-to-set-up-a-policy).
 :::
 
@@ -257,7 +257,7 @@ Torque supports all rego built-in functions, except the following list:
 
 For more details on how to develop policies, see [OPA documentation](https://www.openpolicyagent.org/docs/latest/) and [OPA playground](https://play.openpolicyagent.org/).
 
-:::tip Notes
+:::tip[Notes]
 * For example, custom policies, see [Quali Torque built-in OPA policy templates](https://github.com/QualiTorque/opa).
 * Note that Torque points to a specific commit. Therefore, to introduce a new version of a custom policy, develop, test and pass the policy through your regular git flow. Once you are done, update the commit version in Torque by clicking "Update Rego".
 :::
@@ -268,7 +268,7 @@ Torque allows you to configure your policy with conditions that will trigger man
 
 For example, you could have an approval policy that sets the max_duration for environments at 3 hours, so attempting to launch an environment with a duration that is longer than 3 hours will require approval.
 
-:::tip Notes
+:::tip[Notes]
 Approvers are defined in the __[Approval Channels](/governance/approval-channels)__ administration page.
 :::
 

@@ -475,7 +475,7 @@ grains:
         tag: test-133 
 ```
 
-:::tip note
+:::tip[note]
 * You can specify only one of the parameters (```branch``` or ```commit``` or ```tag```).
 * If "tag" is provided, Torque will track the repo for newer tags. In other words, if a newer tag is found, then an "update" will be detected.
 * If "branch" is provided, Torque will track the head of the branch. In other words, when new commits arrive, an "update" will be detected.
@@ -638,7 +638,7 @@ The ability to use outputs from specific grain usually requires the grain deploy
 
 Use `when` on a grain to control whether that grain runs or is skipped.
 
-:::warning Beta Feature
+:::warning[Beta Feature]
 Grain `when` is currently in beta.
 Behavior and schema details may change as the feature evolves.
 :::
@@ -745,7 +745,7 @@ Note that a direct comparison is case-sensitive and does not tolerate leading or
 
 Use `approvals` on a grain when you need a human gate before that grain executes.
 
-:::warning Beta Feature
+:::warning[Beta Feature]
 Grain `approvals` is currently in beta.
 Behavior and schema details may change as the feature evolves.
 :::
@@ -1544,7 +1544,7 @@ The customization section allows you to control the user interface and presentat
 
 For environment dashboard card layouts under `customization.layout`, see [Dynamic Cards (Environment Layout)](/blueprint-designer-guide/dynamic-cards-environment-layout).
 
-:::note Preview Feature
+:::note[Preview Feature]
 This feature is currently in preview. To get access to customization capabilities, please contact Torque support.
 :::
 

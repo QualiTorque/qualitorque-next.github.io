@@ -146,7 +146,7 @@ Control the visibility of the Approval Requests page. Approval policies will sti
 1.  In **Admin > Configurations**, select **Approval Requests**.
 2.  Toggle the setting to **show or hide** the Approval Requests page.
 
-:::tip __Important__
+:::tip[__Important__]
 Notice that hiding the page does NOT prevent users from applying approval requests for launching, or extending environments.
 :::
 
