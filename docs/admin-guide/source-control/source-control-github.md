@@ -10,7 +10,7 @@ Torque supports connecting asset/blueprint repositories on GitHub out of the box
 - [What is a Personal Access Token?](#what-is-a-personal-access-token)
 - [Connect a repository using a Personal Access Token](#connect-a-repository-using-a-personal-access-token)
 - [Token expiration and revocation](#token-expiration-and-revocation)
-<!-- - [Ensure your organization has granted access to Torque](#ensure-your-organization-has-granted-access-to-torque) -->
+{/* <!-- - [Ensure your organization has granted access to Torque](#ensure-your-organization-has-granted-access-to-torque) --> */}
 
 **This article refers to the SAAS version of GitHub (github.com). If you're using self hosted GitHub Enterprise, check [here](/admin-guide/source-control/Self%20Hosted%20Repositories/overview)**.
 
@@ -48,6 +48,7 @@ Torque connects to GitHub using a Personal Access Token (PAT). Both classic and 
 6. Leave __Self Managed Repository__ unchecked — that option is only for self-hosted GitHub Enterprise. See [Self-Managed GitHub](/admin-guide/source-control/Self%20Hosted%20Repositories/self-managed-github) for that flow.
 7. Click __Connect__.
 
+{/* 
 <!-- :::info TODO
 Document the required token scopes/permissions for classic vs. fine-grained PAT once confirmed.
 ::: -->
@@ -72,6 +73,7 @@ When connecting a repository, Torque installs an OAuth app called __Torque Contr
   
   The Torque app is granted the necessary permissions and the repository is connected.
   6. Return to Torque and continue setting up the connection. -->
+*/}
 
 ## Token expiration and revocation
 

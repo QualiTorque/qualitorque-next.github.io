@@ -10,15 +10,25 @@ const config = {
   url: 'https://docs.qtorque.io/',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.ico',
   organizationName: 'QualiTorque', // Usually your GitHub org/user name.
   projectName: 'torque-docs', // Usually your repo name.
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
+  stylesheets: [
+    {
+      href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap',
+      type: 'text/css',
+    },
+  ],
   future: {
     v4: true,
-    experimental_faster: true,
+    faster: true,
   },
   scripts: [
     // One Trust Cookie policy
@@ -37,7 +47,8 @@ const config = {
     }
   ],
   plugins: [
-    require.resolve("docusaurus-plugin-sass")
+    require.resolve("docusaurus-plugin-sass"),
+    'docusaurus-plugin-image-zoom',
   ],
   presets: [
     [
@@ -89,6 +100,14 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      zoom: {
+        // Click a screenshot to view it larger (docusaurus-plugin-image-zoom). Images in tables, such as the green dots on the roles page, are left out.
+        selector: '.markdown img:not(table img)',
+        background: {
+          light: 'rgb(255, 255, 255)',
+          dark: 'rgb(30, 30, 30)',
+        },
+      },
       navbar: {
         title: '',
         hideOnScroll: true,
